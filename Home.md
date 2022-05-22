@@ -18,7 +18,11 @@ id = 'chat_id'
 대화 리스트에 뜨는 챗봇
 ![화면](https://user-images.githubusercontent.com/102271914/169698491-1a24550d-9601-4759-aaad-e51341aab67b.PNG)
 
-아래 링크를 클릭해서 더 자세한 실행화면을 확인하세요.
+자동으로 나오는 메세지 
+![main](https://user-images.githubusercontent.com/102271914/169701946-cfa17ea4-fd45-4f41-8dce-4df121d1ae32.PNG)
+
+
+아래 링크를 클릭해서 기능별 더 자세한 실행화면을 확인하세요.
 
 ●[Covid-19 기능 실행화면](https://github.com/jingyeong27/Life_Alert_Bot/wiki/covid-19)
 
