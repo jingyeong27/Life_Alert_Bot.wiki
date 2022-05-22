@@ -23,6 +23,10 @@ id = 'chat_id'
 
 ![main](https://user-images.githubusercontent.com/102271914/169701946-cfa17ea4-fd45-4f41-8dce-4df121d1ae32.PNG)
 
+- 주어지는 기능이 아닌 다른 명령을 입력했을 때 나오는 화면
+
+![error](https://user-images.githubusercontent.com/102271914/169706574-365d3c39-0730-484c-b90a-ba4506c1d08f.PNG)
+
 ※아래 링크를 클릭해서 기능별 더 자세한 실행화면을 확인하세요.
 
 [Covid-19 기능 실행화면](https://github.com/jingyeong27/Life_Alert_Bot/wiki/covid-19)
