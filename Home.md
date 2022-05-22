@@ -20,8 +20,11 @@ id = 'chat_id'
 
 아래 링크를 클릭해서 더 자세한 실행화면을 확인하세요.
 ●[Covid-19 기능 실행화면](https://github.com/jingyeong27/Life_Alert_Bot/wiki/covid-19)
+
 ●[날씨 기능 실행화면](https://github.com/jingyeong27/Life_Alert_Bot/wiki/weather)
+
 ●[추천 옷차림 실행화면](https://github.com/jingyeong27/Life_Alert_Bot/wiki/clothes)
+
 ●[뉴스 기능 실행화면](https://github.com/jingyeong27/Life_Alert_Bot/wiki/news)
 
 ### 개발할 때 참고한 사이트
