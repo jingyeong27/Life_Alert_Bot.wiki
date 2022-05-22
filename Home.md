@@ -30,10 +30,10 @@ id = 'chat_id'
 
 ### 개발할 때 참고한 사이트
 
-●[코로나 일일, 평균 확진자](http://ncov.mohw.go.kr/bdBoardList_Real.dobrdId=1&brdGubun=11&ncvContSeq=&contSeq=&board_id=&gubun=)
+●[코로나 일일, 평균 확진자](http://ncov.mohw.go.kr/bdBoardList_Real.do?brdId=1&brdGubun=11&ncvContSeq=&contSeq=&board_id=&gubun=)
 
-●[코로나 누적 확진자](http://ncov.mohw.go.kr/bdBoardList_Real.dobrdId=1&brdGubun=13&ncvContSeq=&contSeq=&board_id=&gubun=)
+●[코로나 누적 확진자](http://ncov.mohw.go.kr/bdBoardList_Real.do?brdId=1&brdGubun=13&ncvContSeq=&contSeq=&board_id=&gubun=)
 
-●[날씨 정보](https://search.naver.com/search.naverwhere=nexearch&sm=top_hty&fbm=1&ie=utf8&query=%EB%82%A0%EC%94%A8)
+●[날씨 정보](https://search.naver.com/search.naver?where=nexearch&sm=top_hty&fbm=1&ie=utf8&query=%EB%82%A0%EC%94%A8)
 
 ●[뉴스 정보](https://search.naver.com/search.naver?where=news&sm=tab_jum&query=%EB%89%B4%EC%8A%A4)
