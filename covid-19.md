@@ -15,4 +15,4 @@
 ## 코로나 방역 지침
 계속 바뀌는 방역 지침을 더이상 헷갈리지 않고 적절히 따르게 하기 위함
 
-![rule](
+![rule](https://user-images.githubusercontent.com/102271914/169706371-4c4b059d-fc84-4036-8fc8-faa9e0b7ef0e.PNG)
