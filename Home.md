@@ -15,10 +15,10 @@ id = 'chat_id'
 ![챗봇과 연결하기](https://user-images.githubusercontent.com/102271635/169682805-a162964a-2064-4ec5-964c-ea21a9f8a51c.png)
 
 ### 실행화면
-대화 리스트에 뜨는 챗봇
+- 대화 리스트에 뜨는 챗봇
 ![화면](https://user-images.githubusercontent.com/102271914/169698491-1a24550d-9601-4759-aaad-e51341aab67b.PNG)
 
-자동으로 나오는 메세지 
+- 자동으로 나오는 메세지 
 ![main](https://user-images.githubusercontent.com/102271914/169701946-cfa17ea4-fd45-4f41-8dce-4df121d1ae32.PNG)
 
 
