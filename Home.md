@@ -7,8 +7,9 @@
 
 ## 챗봇을 실행하기 위한 환경 설정
 
-token = os.environ.get('token',"이곳에 토큰을 넣어주세요")     # 토큰 넣기
-id = 'chat_id를 넣어주세요'         # chat_id
+token = os.environ.get('token',"이곳에 토큰을 넣어주세요") 
+
+id = 'chat_id'  
 
 ![챗봇과 연결하기](https://user-images.githubusercontent.com/102271635/169682805-a162964a-2064-4ec5-964c-ea21a9f8a51c.png)
 
