@@ -10,7 +10,7 @@
 ## 도시별 확진자 수
 서울,대구,인천,부산,광주,울산,제주 중 알고 싶은 도시의 누적 확진자 수를 알려줌
 
-![virus2](https://user-images.githubusercontent.com/102271914/169700386-aaa19f01-2323-4383-a6e9-f0d84ca7fa76.PNG)
+![virus2](https://user-images.githubusercontent.com/102271914/169706420-89ab71b6-bd32-4fa4-ba4d-172975805c53.PNG)
 
 ## 코로나 방역 지침
 계속 바뀌는 방역 지침을 더이상 헷갈리지 않고 적절히 따르게 하기 위함
