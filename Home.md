@@ -15,7 +15,7 @@ id = 'chat_id'
 ![챗봇과 연결하기](https://user-images.githubusercontent.com/102271635/169682805-a162964a-2064-4ec5-964c-ea21a9f8a51c.png)
 
 ### 실행화면
-![화면](img href="https://user-images.githubusercontent.com/102271914/169698491-1a24550d-9601-4759-aaad-e51341aab67b.PNG" width="300" height="200"/)
+![화면]<img href="https://user-images.githubusercontent.com/102271914/169698491-1a24550d-9601-4759-aaad-e51341aab67b.PNG" width="300" height="200"/>
 
 ### 개발할 때 참고한 사이트
 [코로나 일일, 평균 확진자](http://ncov.mohw.go.kr/bdBoardList_Real.dobrdId=1&brdGubun=11&ncvContSeq=&contSeq=&board_id=&gubun=)
