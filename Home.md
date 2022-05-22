@@ -19,16 +19,16 @@ id = 'chat_id'
 ![화면](https://user-images.githubusercontent.com/102271914/169698491-1a24550d-9601-4759-aaad-e51341aab67b.PNG)
 
 아래 링크를 클릭해서 더 자세한 실행화면을 확인하세요.
-[Covid-19 기능 실행화면]
-[날씨 기능 실행화면]
-[추천 옷차림 실행화면]
-[뉴스 기능 실행화면]
+●[Covid-19 기능 실행화면](https://github.com/jingyeong27/Life_Alert_Bot/wiki/covid-19)
+●[날씨 기능 실행화면](https://github.com/jingyeong27/Life_Alert_Bot/wiki/weather)
+●[추천 옷차림 실행화면](https://github.com/jingyeong27/Life_Alert_Bot/wiki/clothes)
+●[뉴스 기능 실행화면](https://github.com/jingyeong27/Life_Alert_Bot/wiki/news)
 
 ### 개발할 때 참고한 사이트
-[코로나 일일, 평균 확진자](http://ncov.mohw.go.kr/bdBoardList_Real.dobrdId=1&brdGubun=11&ncvContSeq=&contSeq=&board_id=&gubun=)
+●[코로나 일일, 평균 확진자](http://ncov.mohw.go.kr/bdBoardList_Real.dobrdId=1&brdGubun=11&ncvContSeq=&contSeq=&board_id=&gubun=)
 
-[코로나 누적 확진자](http://ncov.mohw.go.kr/bdBoardList_Real.dobrdId=1&brdGubun=13&ncvContSeq=&contSeq=&board_id=&gubun=)
+●[코로나 누적 확진자](http://ncov.mohw.go.kr/bdBoardList_Real.dobrdId=1&brdGubun=13&ncvContSeq=&contSeq=&board_id=&gubun=)
 
-[날씨 정보](https://search.naver.com/search.naverwhere=nexearch&sm=top_hty&fbm=1&ie=utf8&query=%EB%82%A0%EC%94%A8)
+●[날씨 정보](https://search.naver.com/search.naverwhere=nexearch&sm=top_hty&fbm=1&ie=utf8&query=%EB%82%A0%EC%94%A8)
 
-[뉴스 정보](https://search.naver.com/search.naver?where=news&sm=tab_jum&query=%EB%89%B4%EC%8A%A4)
+●[뉴스 정보](https://search.naver.com/search.naver?where=news&sm=tab_jum&query=%EB%89%B4%EC%8A%A4)
