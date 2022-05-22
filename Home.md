@@ -1,5 +1,7 @@
 # Life_Alert_Bot
-## : 생활 정보 알림이. 코로나, 날씨, 뉴스와 같은 생활 정보들에 관한 데이터를 웹크롤링을 통해 추출한 후 출력하는 텔레그램 챗봇
+## : 생활 정보 알림이. 
+
+코로나, 날씨, 뉴스와 같은 생활 정보들에 관한 데이터를 웹크롤링을 통해 추출한 후 출력하는 텔레그램 챗봇
 ### 텔레그램을 통해 봇이 제공하는 기능
 1. Covid-19 기능 : 코로나 바이러스 일일/평균/누적 확진자 수를 출력 + 코로나 방역 지침 출력
 2. 날씨 기능 : 사용자의 위치를 추적하여 날씨 출력, 전국의 날씨를 볼 수 있는 링크를 연결
@@ -19,6 +21,7 @@ id = 'chat_id'
 ![화면](https://user-images.githubusercontent.com/102271914/169698491-1a24550d-9601-4759-aaad-e51341aab67b.PNG)
 
 아래 링크를 클릭해서 더 자세한 실행화면을 확인하세요.
+
 ●[Covid-19 기능 실행화면](https://github.com/jingyeong27/Life_Alert_Bot/wiki/covid-19)
 
 ●[날씨 기능 실행화면](https://github.com/jingyeong27/Life_Alert_Bot/wiki/weather)
@@ -28,6 +31,7 @@ id = 'chat_id'
 ●[뉴스 기능 실행화면](https://github.com/jingyeong27/Life_Alert_Bot/wiki/news)
 
 ### 개발할 때 참고한 사이트
+
 ●[코로나 일일, 평균 확진자](http://ncov.mohw.go.kr/bdBoardList_Real.dobrdId=1&brdGubun=11&ncvContSeq=&contSeq=&board_id=&gubun=)
 
 ●[코로나 누적 확진자](http://ncov.mohw.go.kr/bdBoardList_Real.dobrdId=1&brdGubun=13&ncvContSeq=&contSeq=&board_id=&gubun=)
