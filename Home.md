@@ -19,7 +19,7 @@ id = 'chat_id'
 
 ![화면](https://user-images.githubusercontent.com/102271914/169698491-1a24550d-9601-4759-aaad-e51341aab67b.PNG)
 
-- 자동으로 나오는 메세지 
+- 성공적인 실행시 자동으로 보내지는 메세지 
 
 ![main](https://user-images.githubusercontent.com/102271914/169701946-cfa17ea4-fd45-4f41-8dce-4df121d1ae32.PNG)
 
