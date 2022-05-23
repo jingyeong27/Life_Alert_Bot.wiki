@@ -21,7 +21,7 @@ id = 'chat_id'
 
 - 성공적인 실행시 자동으로 보내지는 메세지 
 
-![main](https://user-images.githubusercontent.com/102271914/169701946-cfa17ea4-fd45-4f41-8dce-4df121d1ae32.PNG)
+![main](https://user-images.githubusercontent.com/102271914/169798289-5e154982-57b0-46b1-9a96-27438d02d6c4.PNG)
 
 - 주어지는 기능이 아닌 다른 명령을 입력했을 때 나오는 화면
 
